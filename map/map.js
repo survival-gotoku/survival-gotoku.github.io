@@ -1,6 +1,10 @@
 // 更新履歴 新しいものを上に
 const mapUpdates = [
     {
+        date: "2026/11/30",
+        text: "マップを更新しました：-2_0 , -2_1 , -2_2 , -1_0 , -1_1 , -1_2 , 0_0 , 1_2 , 2_1 , 2_2\nマップを追加しました：-3_1 , -3_2 , -3_3 , -3_4 , -2_3 , -2_4 , -1_3 , -1_4 , 0_3 , 0_4 , 1_3 , 1_4"
+    },
+    {
         date: "2026/11/29",
         text: "駅の名前を更新しました。"
     },
@@ -279,20 +283,6 @@ const facilities = [
 
 ];
 
-// const facilities = [
-
-//     {
-//         id: "test",
-//         name: "test",
-//         description: "これはテストです。座標は全く異なります。",
-
-//         x: 0,
-//         y: 64,
-//         z: 0
-//     }
-
-// ];
-
 const railwayLines = [
     {
         id: "line_ss_1",
@@ -479,12 +469,26 @@ const TILE_HEIGHT = 1549;
 └──────┴──────┴──────┴──────┴──────┘
 */
 const mapTiles = [
+    "-3_4.png",
+    "-2_4.png",
+    "-1_4.png",
+    "0_4.png",
+    "1_4.png",
+
+    "-3_3.png",
+    "-2_3.png",
+    "-1_3.png",
+    "0_3.png",
+    "1_3.png",
+
+    "-3_2.png",
     "-2_2.png",
     "-1_2.png",
     "0_2.png",
     "1_2.png",
     "2_2.png",
 
+    "-3_1.png",
     "-2_1.png",
     "-1_1.png",
     "0_1.png",
@@ -1055,10 +1059,8 @@ facilities.forEach(
                 "button"
             );
 
-
         pin.className =
             "map-pin";
-
 
         pin.id =
             facility.id;
