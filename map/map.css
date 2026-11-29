@@ -3,19 +3,10 @@
 ======================================== */
 
 .map-page {
-
-    width:
-        100%;
-
-    height:
-        calc(100vh - 70px);
-
-    margin-top:
-        70px;
-
-    overflow:
-        hidden;
-
+    width: 100%;
+    height: calc(100vh - 70px);
+    margin-top: 70px;
+    overflow: hidden;
 }
 
 
@@ -24,29 +15,15 @@
 ======================================== */
 
 .map-header {
-
-    height:
-        40px;
-
-    box-sizing:
-        border-box;
-
-    padding:
-        8px 30px;
-
+    height: 40px;
+    box-sizing: border-box;
+    padding: 8px 30px;
 }
-
 
 .map-header p {
-
-    margin:
-        0;
-
-    color:
-        var(--subtext);
-
+    margin: 0;
+    color: var(--subtext);
 }
-
 
 .map-home-button {
     display: none;
@@ -97,15 +74,8 @@
         align-items: center;
         justify-content: center;
 
-        background: rgba(255, 255, 255, 0.35);
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-
         color: #333;
         text-decoration: none;
-
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
     }
 
     .map-zoom-control {
@@ -130,13 +100,6 @@
 
         padding: 4px 8px;
 
-        background: rgba(255, 255, 255, 0.35) !important;
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
-
         z-index: 1001;
     }
 
@@ -152,58 +115,49 @@
 
         background: transparent !important;
         border: none !important;
-        box-shadow: none !important;
         padding: 0;
         margin-bottom: 0 !important;
         padding-bottom: 0 !important;
     }
 
-    #facility-menu-toggle {
-        background: rgba(255, 255, 255, 0.35) !important;
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
-    }
-
     #facility-list,
     #facility-filter {
-        background: rgba(255, 255, 255, 0.35) !important;
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
-        box-shadow: none;
         margin-bottom: 0 !important;
     }
-
-    .map-info-toggle {
-        background: rgba(255, 255, 255, 0.35) !important;
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
-
-        box-shadow: none;
-    }
     #map-info-menu {
-        background: rgba(255, 255, 255, 0.35) !important;
-        border: 1px solid rgba(128, 128, 128, 0.35);
-        border-radius: 10px;
-
-        backdrop-filter: blur(3px);
-        -webkit-backdrop-filter: blur(3px);
-
-        box-shadow: none;
-
         left: auto;
         right: 0;
         max-width: calc(100vw - 24px);
         box-sizing: border-box;
     }
-    .map-info-menu-wrap {
-        position: relative;
+    #map-info-panel {
+        max-height: calc(100dvh - 32px);
+        padding: 20px;
+    }
+    /* 半透明デザイン共通 */
+    .map-home-button,
+    .map-zoom-control,
+    #facility-menu-toggle,
+    #facility-list,
+    #facility-filter,
+    .map-info-toggle,
+    #map-info-menu {
+        background: rgba(255, 255, 255, 0.35) !important;
+        border: 1px solid rgba(128, 128, 128, 0.35) !important;
+        border-radius: 10px;
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+        box-shadow: none;
+    }
+
+    /* ホバー時の共通デザイン */
+    .map-home-button:hover,
+    .map-zoom-control:hover,
+    #facility-menu-toggle:hover,
+    .map-info-toggle:hover,
+    .facility-list-item:hover,
+    #map-info-menu button:hover {
+        background: rgba(255, 255, 255, 0.65) !important;
     }
 }
 
@@ -782,18 +736,16 @@
 
 .map-info-toggle {
     flex: 0 0 48px;
-    width: 48px;
+    width: 100%;
+    height: 100%;
+    min-height: 46px;
     padding: 0;
-
     border: 1px solid var(--border);
     border-radius: 10px;
-
     background: var(--card);
     color: var(--text);
-
-    font-size: 18px;
+    font-size: 20px;
     cursor: pointer;
-
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
 }
 
@@ -895,7 +847,12 @@
 
 
 /* 更新履歴・クレジット */
-
+#map-update-list p {
+    margin: 0;
+    color: var(--text);
+    line-height: 1.6;
+    white-space: pre-line;
+}
 #map-update-list,
 #map-credit-list {
     margin: 0;
@@ -913,15 +870,8 @@
 #map-update-list time {
     display: block;
     margin-bottom: 5px;
-
     color: var(--subtext);
     font-size: 13px;
-}
-
-#map-update-list p {
-    margin: 0;
-    color: var(--text);
-    line-height: 1.6;
 }
 
 #map-credit-list li {
@@ -934,52 +884,9 @@
     color: var(--subtext);
 }
 
-
-/* ========================================
-   スマートフォン
-======================================== */
-
-@media (max-width: 768px) {
-
-    #map-info-panel {
-        max-height: calc(100dvh - 32px);
-        padding: 20px;
-    }
-
-}
-
 /* ========================================
    マップ情報フライアウト
 ======================================== */
-
-.map-info-menu-wrap {
-    position: relative;
-    flex: 0 0 48px;
-    width: 48px;
-}
-
-.map-info-menu-wrap .map-info-toggle {
-    width: 100%;
-    height: 100%;
-    min-height: 46px;
-    padding: 0;
-
-    border: 1px solid var(--border);
-    border-radius: 10px;
-
-    background: var(--card);
-    color: var(--text);
-
-    font-size: 20px;
-    cursor: pointer;
-
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
-}
-
-.map-info-menu-wrap .map-info-toggle:hover {
-    background: var(--background-alt);
-}
-
 
 /* フライアウト */
 
@@ -1028,120 +935,11 @@
     background: var(--background-alt);
 }
 
-
-/* ========================================
-   マップ情報画面
-======================================== */
-
-#map-info-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 2000;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    padding: 20px;
-    box-sizing: border-box;
-
-    background: rgba(0, 0, 0, 0.55);
-}
-
-#map-info-overlay[hidden] {
-    display: none;
-}
-
-#map-info-panel {
-    width: 100%;
-    max-width: 520px;
-    max-height: 80vh;
-
-    overflow-y: auto;
-    box-sizing: border-box;
-
-    padding: 24px;
-
-    background: var(--card);
-    color: var(--text);
-
-    border: 1px solid var(--border);
-    border-radius: 12px;
-
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
-}
-
-.map-info-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    margin-bottom: 20px;
-}
-
-.map-info-header h2 {
-    margin: 0;
-    color: var(--text);
-    font-size: 21px;
-}
-
-#map-info-close {
-    border: none;
-    background: transparent;
-
-    color: var(--subtext);
-    font-size: 28px;
-
-    cursor: pointer;
-}
-
-
 /* 各画面 */
 
 .map-info-view[hidden] {
     display: none;
 }
-
-
-/* 更新履歴・クレジット */
-
-#map-update-list,
-#map-credit-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-#map-update-list li,
-#map-credit-list li {
-    padding: 12px 4px;
-    border-bottom: 1px solid var(--border);
-    color: var(--text);
-}
-
-#map-update-list time {
-    display: block;
-    margin-bottom: 5px;
-    color: var(--subtext);
-    font-size: 13px;
-}
-
-#map-update-list p {
-    margin: 0;
-    color: var(--text);
-    line-height: 1.6;
-}
-
-#map-credit-list li {
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-}
-
-#map-credit-list li span:first-child {
-    color: var(--subtext);
-}
-
 
 /* ========================================
    デバッグ画面
@@ -1193,17 +991,6 @@
 }
 
 
-/* スマートフォン */
-
-@media (max-width: 768px) {
-
-    #map-info-panel {
-        max-height: calc(100dvh - 32px);
-        padding: 20px;
-    }
-
-}
-
 /* ========================================
    マップ画像名（デバッグ）
 ======================================== */
@@ -1236,3 +1023,4 @@
     z-index: 5;
 
 }
+
