@@ -1,6 +1,10 @@
 // 更新履歴 新しいものを上に
 const mapUpdates = [
     {
+        date: "2026/12/05",
+        text: "路線の色を更新しました。"
+    },
+    {
         date: "2026/11/30",
         text: "マップを更新しました：-2_0 , -2_1 , -2_2 , -1_0 , -1_1 , -1_2 , 0_0 , 1_2 , 2_1 , 2_2\nマップを追加しました：-3_1 , -3_2 , -3_3 , -3_4 , -2_3 , -2_4 , -1_3 , -1_4 , 0_3 , 0_4 , 1_3 , 1_4"
     },
@@ -349,7 +353,7 @@ const railwayLines = [
         id: "line_shin_2",
         name: "ミニ新幹線",
         category: "railway",
-        color: "#e5c337",
+        color: "#6e6e6e",
         points: [
             { x: 1805, z: -10 },
             { x: 1850, z: -55 },
@@ -360,7 +364,7 @@ const railwayLines = [
         id: "line_shin_3",
         name: "要塞ローカル鉄道",
         category: "railway",
-        color: "#e5c337",
+        color: "#6e6e6e",
         points: [
             { x: 1800, z: 0 },
             { x: 1800, z: -257 },
@@ -394,7 +398,7 @@ const railwayLines = [
         id: "line_shin_6",
         name: "北陸新幹線支線(仮)",
         category: "railway",
-        color: "#db7d99",
+        color: "#6e6e6e",
         points: [
             { x: 0, z: -2600 },
             { x: -1200, z: -2600 },
@@ -404,7 +408,7 @@ const railwayLines = [
         id: "line_shin_7",
         name: "東海道新幹線支線(仮)",
         category: "railway",
-        color: "#5aff19",
+        color: "#6e6e6e",
         points: [
             { x: -1500, z: 0 },
             { x: -1500, z: -270 },
@@ -414,7 +418,7 @@ const railwayLines = [
         id: "line_shin_8",
         name: "南海新幹線支線(仮)",
         category: "railway",
-        color: "#e5c337",
+        color: "#6e6e6e",
         points: [
             { x: 3, z: 1650 },
             { x: 3, z: 1675 },
